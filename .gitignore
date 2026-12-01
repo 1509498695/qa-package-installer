@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+tools/
+build/
+dist/
+*-staging/
+*.zip
+*.jar
+*.spec
+*.whl
+/build-log.txt
+/acceptance-*.txt
+/*验收*.txt
+/验收记录.md
+/*界面*.png
+/*配置预览*.png
